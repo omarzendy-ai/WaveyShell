@@ -1,0 +1,2 @@
+# WaveyShell
+Hyprland QML Shell 
