@@ -1,4 +1,5 @@
-<p align="center"><img src="logo.png" width="140" alt="WeavyShell logo"></p>
+![Uploading logo.png…]()
+
 
 <h1 align="center">WeavyShell</h1>
 
